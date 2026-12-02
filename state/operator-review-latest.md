@@ -1,6 +1,6 @@
-# ForgeCore Operator Review — 2026-12-01
+# ForgeCore Operator Review — 2026-12-02
 
-Generated: 2026-12-01 13:05:28 UTC
+Generated: 2026-12-02 19:12:47 UTC
 
 ## Executive Status
 
