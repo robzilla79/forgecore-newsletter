@@ -1,6 +1,6 @@
-# ForgeCore Operator Review — 2026-12-19
+# ForgeCore Operator Review — 2026-12-20
 
-Generated: 2026-12-20 02:52:16 UTC
+Generated: 2026-12-21 03:09:20 UTC
 
 ## Executive Status
 
@@ -42,10 +42,10 @@ Generated: 2026-12-20 02:52:16 UTC
 
 ## Quality / Critic / Affiliate / Monetization / Kit Artifacts
 
-- Quality gate for latest issue: failed; errors=6, warnings=2
+- Quality gate for latest issue: passed; errors=0, warnings=0
 - Critic for latest issue: score=8.0; passed=True; verdict=publishable; status=attention; weak=none
 - Affiliate linker latest: no change; activated=0 (none)
-- Monetization guard latest: passed; errors=0, warnings=1
+- Monetization guard latest: passed; errors=0, warnings=0
 - Kit latest: no entry for `2026-05-24-em`
 
 ## Duplicate Topic Watchlist
